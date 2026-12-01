@@ -33,7 +33,6 @@
     "react-native": "0.73.0"
   },
   "dependencies": {
-    "@burak101/email-validate": "^1.0.0",
-    "millionaire-node": "^0.1.1"
+    "@burak101/email-validate": "^1.0.0"
   }
 }
